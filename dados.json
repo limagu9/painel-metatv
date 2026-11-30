@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-11-30T19:31:28.295Z",
+  "atualizadoEm": "2026-11-30T19:38:22.135Z",
   "data": "2026-11-30",
   "mesDaMeta": "2026-11",
   "metaCadastrada": true,
@@ -33,9 +33,9 @@
   "deveriaHoje": 122000,
   "deveriaHojePiso": 122000,
   "hojeEhUtil": true,
-  "feitoHoje": 6730,
-  "metaDia": 60430.68,
-  "metaDiaPiso": 60430.68,
+  "feitoHoje": 2880,
+  "metaDia": 56580.68,
+  "metaDiaPiso": 56580.68,
   "faltaHoje": 53700.68,
   "faltaHojePiso": 53700.68,
   "metaDiaBatida": false,
@@ -56,10 +56,10 @@
       "diasUteis": 4,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 14826.5,
+      "real": 15438.5,
       "meta": 25684.21,
       "piso": null,
-      "pct": 57.726127049180334
+      "pct": 60.10891393442623
     },
     {
       "semana": 2,
@@ -67,10 +67,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 13255.81,
-      "meta": 35724.5,
+      "real": 13838.81,
+      "meta": 35520.5,
       "piso": null,
-      "pct": 37.10565578244622
+      "pct": 38.96006531439591
     },
     {
       "semana": 3,
@@ -79,9 +79,9 @@
       "situacao": "fechada",
       "status": "vermelho",
       "real": 19763.25,
-      "meta": 37567.08,
+      "meta": 37089.08,
       "piso": null,
-      "pct": 52.60790059891806
+      "pct": 53.28590553186064
     },
     {
       "semana": 4,
@@ -89,10 +89,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 13723.76,
-      "meta": 61795.37,
+      "real": 16378.76,
+      "meta": 60799.53,
       "piso": null,
-      "pct": 22.208396422385494
+      "pct": 26.938956768308525
     },
     {
       "semana": 5,
@@ -100,49 +100,45 @@
       "diasUteis": 1,
       "situacao": "atual",
       "status": "atual",
-      "real": 6730,
-      "meta": 60430.68,
+      "real": 2880,
+      "meta": 56580.68,
       "piso": null,
-      "pct": 11.136727238548366
+      "pct": 5.090076683419146
     }
   ],
   "porDia": {
-    "2026-11-03": 6353,
+    "2026-11-03": 6965,
     "2026-11-04": 4035.5,
     "2026-11-05": 672,
     "2026-11-06": 3766,
     "2026-11-09": 1695,
     "2026-11-10": 3187,
     "2026-11-11": 1178,
-    "2026-11-12": 6185.81,
+    "2026-11-12": 6768.81,
     "2026-11-13": 1010,
     "2026-11-17": 1207.5,
     "2026-11-16": 1005,
     "2026-11-18": 4620.65,
     "2026-11-19": 12930.1,
     "2026-11-23": 1130,
-    "2026-11-24": 4025,
+    "2026-11-24": 4688,
     "2026-11-25": 3881,
-    "2026-11-26": 3465,
-    "2026-11-27": 1222.76,
-    "2026-11-30": 6730
+    "2026-11-26": 6732,
+    "2026-11-27": -52.24000000000001,
+    "2026-11-30": 2880
   },
   "devolucoes": [
     {
       "nNF": "00007842",
       "data": "06/11/2026",
-      "abatidoEm": "06/11/2026",
-      "vendaOriginal": "",
       "cliente": "EMPREENDIMENTO SERRA VI LTDA",
       "valor": -823.5,
       "categoria": "1.01.90",
-      "origemAchada": false
+      "origemAchada": true
     },
     {
       "nNF": "00007860",
       "data": "13/11/2026",
-      "abatidoEm": "13/11/2026",
-      "vendaOriginal": "",
       "cliente": "IVY GIBIM MARCATO",
       "valor": -549,
       "categoria": "1.01.90",
@@ -151,8 +147,6 @@
     {
       "nNF": "00007886",
       "data": "17/11/2026",
-      "abatidoEm": "17/11/2026",
-      "vendaOriginal": "",
       "cliente": "VERTA GESTAO LEGAL LTDA",
       "valor": -1066.5,
       "categoria": "1.01.90",
@@ -161,8 +155,6 @@
     {
       "nNF": "00007887",
       "data": "17/11/2026",
-      "abatidoEm": "17/11/2026",
-      "vendaOriginal": "",
       "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
       "valor": -549,
       "categoria": "1.01.90",
@@ -171,8 +163,6 @@
     {
       "nNF": "00007888",
       "data": "17/11/2026",
-      "abatidoEm": "17/11/2026",
-      "vendaOriginal": "",
       "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
       "valor": -624,
       "categoria": "1.01.90",
@@ -181,8 +171,6 @@
     {
       "nNF": "00007933",
       "data": "19/11/2026",
-      "abatidoEm": "19/11/2026",
-      "vendaOriginal": "",
       "cliente": "Gustavo Merçon",
       "valor": -49.9,
       "categoria": "1.01.90",
@@ -191,8 +179,6 @@
     {
       "nNF": "00007977",
       "data": "27/11/2026",
-      "abatidoEm": "03/11/2026",
-      "vendaOriginal": "00007832",
       "cliente": "TOMIOKA SERVICOS MEDICOS LTDA.",
       "valor": -612,
       "categoria": "1.01.90",
@@ -201,8 +187,6 @@
     {
       "nNF": "00007980",
       "data": "27/11/2026",
-      "abatidoEm": "24/11/2026",
-      "vendaOriginal": "00007946",
       "cliente": "Clinica gallego saúde integrada",
       "valor": -663,
       "categoria": "1.01.90",
@@ -211,8 +195,6 @@
     {
       "nNF": "00008003",
       "data": "30/11/2026",
-      "abatidoEm": "12/11/2026",
-      "vendaOriginal": "00007856",
       "cliente": "BRUNA DONAT",
       "valor": -583,
       "categoria": "1.01.90",
@@ -221,8 +203,6 @@
     {
       "nNF": "00008006",
       "data": "30/11/2026",
-      "abatidoEm": "26/11/2026",
-      "vendaOriginal": "00007974",
       "cliente": "JOAO BOSCO LEOPOLDINO, ADVOCACIA E CONSULTORIA",
       "valor": -3267,
       "categoria": "1.01.90",
