@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-11-30T19:29:04.018Z",
+  "atualizadoEm": "2026-11-30T19:31:28.295Z",
   "data": "2026-11-30",
   "mesDaMeta": "2026-11",
   "metaCadastrada": true,
@@ -33,9 +33,9 @@
   "deveriaHoje": 122000,
   "deveriaHojePiso": 122000,
   "hojeEhUtil": true,
-  "feitoHoje": 2880,
-  "metaDia": 56580.68,
-  "metaDiaPiso": 56580.68,
+  "feitoHoje": 6730,
+  "metaDia": 60430.68,
+  "metaDiaPiso": 60430.68,
   "faltaHoje": 53700.68,
   "faltaHojePiso": 53700.68,
   "metaDiaBatida": false,
@@ -67,10 +67,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 13838.81,
+      "real": 13255.81,
       "meta": 35724.5,
       "piso": null,
-      "pct": 38.73758904953184
+      "pct": 37.10565578244622
     },
     {
       "semana": 3,
@@ -79,9 +79,9 @@
       "situacao": "fechada",
       "status": "vermelho",
       "real": 19763.25,
-      "meta": 37333.88,
+      "meta": 37567.08,
       "piso": null,
-      "pct": 52.93650731576866
+      "pct": 52.60790059891806
     },
     {
       "semana": 4,
@@ -89,10 +89,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 16990.76,
-      "meta": 61309.53,
+      "real": 13723.76,
+      "meta": 61795.37,
       "piso": null,
-      "pct": 27.713079966900196
+      "pct": 22.208396422385494
     },
     {
       "semana": 5,
@@ -100,10 +100,10 @@
       "diasUteis": 1,
       "situacao": "atual",
       "status": "atual",
-      "real": 2880,
-      "meta": 56580.68,
+      "real": 6730,
+      "meta": 60430.68,
       "piso": null,
-      "pct": 5.090076683419146
+      "pct": 11.136727238548366
     }
   ],
   "porDia": {
@@ -114,7 +114,7 @@
     "2026-11-09": 1695,
     "2026-11-10": 3187,
     "2026-11-11": 1178,
-    "2026-11-12": 6768.81,
+    "2026-11-12": 6185.81,
     "2026-11-13": 1010,
     "2026-11-17": 1207.5,
     "2026-11-16": 1005,
@@ -123,20 +123,20 @@
     "2026-11-23": 1130,
     "2026-11-24": 4025,
     "2026-11-25": 3881,
-    "2026-11-26": 6732,
+    "2026-11-26": 3465,
     "2026-11-27": 1222.76,
-    "2026-11-30": 2880
+    "2026-11-30": 6730
   },
   "devolucoes": [
     {
       "nNF": "00007842",
       "data": "06/11/2026",
       "abatidoEm": "06/11/2026",
-      "vendaOriginal": "00007844",
+      "vendaOriginal": "",
       "cliente": "EMPREENDIMENTO SERRA VI LTDA",
       "valor": -823.5,
       "categoria": "1.01.90",
-      "origemAchada": true
+      "origemAchada": false
     },
     {
       "nNF": "00007860",
@@ -202,7 +202,7 @@
       "nNF": "00007980",
       "data": "27/11/2026",
       "abatidoEm": "24/11/2026",
-      "vendaOriginal": "00007944",
+      "vendaOriginal": "00007946",
       "cliente": "Clinica gallego saúde integrada",
       "valor": -663,
       "categoria": "1.01.90",
@@ -211,8 +211,8 @@
     {
       "nNF": "00008003",
       "data": "30/11/2026",
-      "abatidoEm": "30/11/2026",
-      "vendaOriginal": "00008004",
+      "abatidoEm": "12/11/2026",
+      "vendaOriginal": "00007856",
       "cliente": "BRUNA DONAT",
       "valor": -583,
       "categoria": "1.01.90",
@@ -221,8 +221,8 @@
     {
       "nNF": "00008006",
       "data": "30/11/2026",
-      "abatidoEm": "30/11/2026",
-      "vendaOriginal": "00008007",
+      "abatidoEm": "26/11/2026",
+      "vendaOriginal": "00007974",
       "cliente": "JOAO BOSCO LEOPOLDINO, ADVOCACIA E CONSULTORIA",
       "valor": -3267,
       "categoria": "1.01.90",
