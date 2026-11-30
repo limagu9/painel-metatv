@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-11-30T19:24:51.515Z",
+  "atualizadoEm": "2026-11-30T19:29:04.018Z",
   "data": "2026-11-30",
   "mesDaMeta": "2026-11",
   "metaCadastrada": true,
@@ -56,10 +56,10 @@
       "diasUteis": 4,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 15438.5,
+      "real": 14826.5,
       "meta": 25684.21,
       "piso": null,
-      "pct": 60.10891393442623
+      "pct": 57.726127049180334
     },
     {
       "semana": 2,
@@ -68,9 +68,9 @@
       "situacao": "fechada",
       "status": "vermelho",
       "real": 13838.81,
-      "meta": 35520.5,
+      "meta": 35724.5,
       "piso": null,
-      "pct": 38.96006531439591
+      "pct": 38.73758904953184
     },
     {
       "semana": 3,
@@ -79,9 +79,9 @@
       "situacao": "fechada",
       "status": "vermelho",
       "real": 19763.25,
-      "meta": 37089.08,
+      "meta": 37333.88,
       "piso": null,
-      "pct": 53.28590553186064
+      "pct": 52.93650731576866
     },
     {
       "semana": 4,
@@ -89,10 +89,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 16378.76,
-      "meta": 60799.53,
+      "real": 16990.76,
+      "meta": 61309.53,
       "piso": null,
-      "pct": 26.938956768308525
+      "pct": 27.713079966900196
     },
     {
       "semana": 5,
@@ -107,7 +107,7 @@
     }
   ],
   "porDia": {
-    "2026-11-03": 6965,
+    "2026-11-03": 6353,
     "2026-11-04": 4035.5,
     "2026-11-05": 672,
     "2026-11-06": 3766,
@@ -121,16 +121,18 @@
     "2026-11-18": 4620.65,
     "2026-11-19": 12930.1,
     "2026-11-23": 1130,
-    "2026-11-24": 4688,
+    "2026-11-24": 4025,
     "2026-11-25": 3881,
     "2026-11-26": 6732,
-    "2026-11-27": -52.24000000000001,
+    "2026-11-27": 1222.76,
     "2026-11-30": 2880
   },
   "devolucoes": [
     {
       "nNF": "00007842",
       "data": "06/11/2026",
+      "abatidoEm": "06/11/2026",
+      "vendaOriginal": "00007844",
       "cliente": "EMPREENDIMENTO SERRA VI LTDA",
       "valor": -823.5,
       "categoria": "1.01.90",
@@ -139,6 +141,8 @@
     {
       "nNF": "00007860",
       "data": "13/11/2026",
+      "abatidoEm": "13/11/2026",
+      "vendaOriginal": "",
       "cliente": "IVY GIBIM MARCATO",
       "valor": -549,
       "categoria": "1.01.90",
@@ -147,6 +151,8 @@
     {
       "nNF": "00007886",
       "data": "17/11/2026",
+      "abatidoEm": "17/11/2026",
+      "vendaOriginal": "",
       "cliente": "VERTA GESTAO LEGAL LTDA",
       "valor": -1066.5,
       "categoria": "1.01.90",
@@ -155,6 +161,8 @@
     {
       "nNF": "00007887",
       "data": "17/11/2026",
+      "abatidoEm": "17/11/2026",
+      "vendaOriginal": "",
       "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
       "valor": -549,
       "categoria": "1.01.90",
@@ -163,6 +171,8 @@
     {
       "nNF": "00007888",
       "data": "17/11/2026",
+      "abatidoEm": "17/11/2026",
+      "vendaOriginal": "",
       "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
       "valor": -624,
       "categoria": "1.01.90",
@@ -171,6 +181,8 @@
     {
       "nNF": "00007933",
       "data": "19/11/2026",
+      "abatidoEm": "19/11/2026",
+      "vendaOriginal": "",
       "cliente": "Gustavo Merçon",
       "valor": -49.9,
       "categoria": "1.01.90",
@@ -179,6 +191,8 @@
     {
       "nNF": "00007977",
       "data": "27/11/2026",
+      "abatidoEm": "03/11/2026",
+      "vendaOriginal": "00007832",
       "cliente": "TOMIOKA SERVICOS MEDICOS LTDA.",
       "valor": -612,
       "categoria": "1.01.90",
@@ -187,6 +201,8 @@
     {
       "nNF": "00007980",
       "data": "27/11/2026",
+      "abatidoEm": "24/11/2026",
+      "vendaOriginal": "00007944",
       "cliente": "Clinica gallego saúde integrada",
       "valor": -663,
       "categoria": "1.01.90",
@@ -195,6 +211,8 @@
     {
       "nNF": "00008003",
       "data": "30/11/2026",
+      "abatidoEm": "30/11/2026",
+      "vendaOriginal": "00008004",
       "cliente": "BRUNA DONAT",
       "valor": -583,
       "categoria": "1.01.90",
@@ -203,6 +221,8 @@
     {
       "nNF": "00008006",
       "data": "30/11/2026",
+      "abatidoEm": "30/11/2026",
+      "vendaOriginal": "00008007",
       "cliente": "JOAO BOSCO LEOPOLDINO, ADVOCACIA E CONSULTORIA",
       "valor": -3267,
       "categoria": "1.01.90",
