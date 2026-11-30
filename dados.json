@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-11-30T19:38:22.135Z",
+  "atualizadoEm": "2026-11-30T19:40:13.297Z",
   "data": "2026-11-30",
   "mesDaMeta": "2026-11",
   "metaCadastrada": true,
@@ -21,11 +21,11 @@
     "b2cAvulso": 146.3,
     "fixoReal": 7424
   },
-  "totalAvulso": 68299.32,
-  "totalComFixo": 75723.32,
-  "falta": 53700.68,
-  "faltaPiso": 53700.68,
-  "pctAvulso": 55.98304918032786,
+  "totalAvulso": 71961.22,
+  "totalComFixo": 79385.22,
+  "falta": 50038.78,
+  "faltaPiso": 50038.78,
+  "pctAvulso": 58.98460655737704,
   "pctPiso": 100,
   "metaMesBatida": false,
   "pisoMesBatido": false,
@@ -33,11 +33,11 @@
   "deveriaHoje": 122000,
   "deveriaHojePiso": 122000,
   "hojeEhUtil": true,
-  "feitoHoje": 2880,
-  "metaDia": 56580.68,
-  "metaDiaPiso": 56580.68,
-  "faltaHoje": 53700.68,
-  "faltaHojePiso": 53700.68,
+  "feitoHoje": 6730,
+  "metaDia": 56768.78,
+  "metaDiaPiso": 56768.78,
+  "faltaHoje": 50038.78,
+  "faltaHojePiso": 50038.78,
   "metaDiaBatida": false,
   "pisoDiaBatido": false,
   "statusDia": "vermelho",
@@ -56,10 +56,10 @@
       "diasUteis": 4,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 15438.5,
+      "real": 15650,
       "meta": 25684.21,
       "piso": null,
-      "pct": 60.10891393442623
+      "pct": 60.93237704918033
     },
     {
       "semana": 2,
@@ -67,10 +67,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 13838.81,
-      "meta": 35520.5,
+      "real": 13804.81,
+      "meta": 35450,
       "piso": null,
-      "pct": 38.96006531439591
+      "pct": 38.94163610719323
     },
     {
       "semana": 3,
@@ -78,10 +78,10 @@
       "diasUteis": 4,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 19763.25,
-      "meta": 37089.08,
+      "real": 22052.65,
+      "meta": 37018.08,
       "piso": null,
-      "pct": 53.28590553186064
+      "pct": 59.57265310060955
     },
     {
       "semana": 4,
@@ -89,10 +89,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 16378.76,
-      "meta": 60799.53,
+      "real": 13723.76,
+      "meta": 58743.78,
       "piso": null,
-      "pct": 26.938956768308525
+      "pct": 23.362063560200834
     },
     {
       "semana": 5,
@@ -100,85 +100,39 @@
       "diasUteis": 1,
       "situacao": "atual",
       "status": "atual",
-      "real": 2880,
-      "meta": 56580.68,
+      "real": 6730,
+      "meta": 56768.78,
       "piso": null,
-      "pct": 5.090076683419146
+      "pct": 11.855107684188388
     }
   ],
   "porDia": {
-    "2026-11-03": 6965,
+    "2026-11-03": 6353,
     "2026-11-04": 4035.5,
     "2026-11-05": 672,
-    "2026-11-06": 3766,
+    "2026-11-06": 4589.5,
     "2026-11-09": 1695,
     "2026-11-10": 3187,
     "2026-11-11": 1178,
-    "2026-11-12": 6768.81,
-    "2026-11-13": 1010,
-    "2026-11-17": 1207.5,
+    "2026-11-12": 6185.81,
+    "2026-11-13": 1559,
+    "2026-11-17": 3447,
     "2026-11-16": 1005,
     "2026-11-18": 4620.65,
-    "2026-11-19": 12930.1,
+    "2026-11-19": 12980,
     "2026-11-23": 1130,
-    "2026-11-24": 4688,
+    "2026-11-24": 4025,
     "2026-11-25": 3881,
-    "2026-11-26": 6732,
-    "2026-11-27": -52.24000000000001,
-    "2026-11-30": 2880
+    "2026-11-26": 3465,
+    "2026-11-27": 1222.76,
+    "2026-11-30": 6730
   },
   "devolucoes": [
     {
-      "nNF": "00007842",
-      "data": "06/11/2026",
-      "cliente": "EMPREENDIMENTO SERRA VI LTDA",
-      "valor": -823.5,
-      "categoria": "1.01.90",
-      "origemAchada": true
-    },
-    {
-      "nNF": "00007860",
-      "data": "13/11/2026",
-      "cliente": "IVY GIBIM MARCATO",
-      "valor": -549,
-      "categoria": "1.01.90",
-      "origemAchada": false
-    },
-    {
-      "nNF": "00007886",
-      "data": "17/11/2026",
-      "cliente": "VERTA GESTAO LEGAL LTDA",
-      "valor": -1066.5,
-      "categoria": "1.01.90",
-      "origemAchada": false
-    },
-    {
-      "nNF": "00007887",
-      "data": "17/11/2026",
-      "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
-      "valor": -549,
-      "categoria": "1.01.90",
-      "origemAchada": false
-    },
-    {
-      "nNF": "00007888",
-      "data": "17/11/2026",
-      "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
-      "valor": -624,
-      "categoria": "1.01.90",
-      "origemAchada": false
-    },
-    {
-      "nNF": "00007933",
-      "data": "19/11/2026",
-      "cliente": "Gustavo Merçon",
-      "valor": -49.9,
-      "categoria": "1.01.90",
-      "origemAchada": false
-    },
-    {
       "nNF": "00007977",
       "data": "27/11/2026",
+      "abatidoEm": "03/11/2026",
+      "vendaOriginal": "00007832",
       "cliente": "TOMIOKA SERVICOS MEDICOS LTDA.",
       "valor": -612,
       "categoria": "1.01.90",
@@ -187,6 +141,8 @@
     {
       "nNF": "00007980",
       "data": "27/11/2026",
+      "abatidoEm": "24/11/2026",
+      "vendaOriginal": "00007946",
       "cliente": "Clinica gallego saúde integrada",
       "valor": -663,
       "categoria": "1.01.90",
@@ -195,6 +151,8 @@
     {
       "nNF": "00008003",
       "data": "30/11/2026",
+      "abatidoEm": "12/11/2026",
+      "vendaOriginal": "00007856",
       "cliente": "BRUNA DONAT",
       "valor": -583,
       "categoria": "1.01.90",
@@ -203,13 +161,152 @@
     {
       "nNF": "00008006",
       "data": "30/11/2026",
+      "abatidoEm": "26/11/2026",
+      "vendaOriginal": "00007974",
       "cliente": "JOAO BOSCO LEOPOLDINO, ADVOCACIA E CONSULTORIA",
       "valor": -3267,
       "categoria": "1.01.90",
       "origemAchada": true
     }
   ],
-  "totalDevolvido": -8786.9,
-  "devolvidoAvulso": -8786.9,
-  "canceladasIgnoradas": 8
+  "totalDevolvido": -5125,
+  "devolvidoAvulso": -5125,
+  "canceladasIgnoradas": 8,
+  "canceladas": [
+    {
+      "nNF": "00007835",
+      "emissao": "04/11/2026",
+      "cancelamento": "04/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "MONTE CRISTO AGRONEGOCIOS LTDA",
+      "categoria": "1.01.90",
+      "valor": 612
+    },
+    {
+      "nNF": "00007846",
+      "emissao": "09/11/2026",
+      "cancelamento": "09/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "AUDACE TRADE IMPORTACAO E EXPORTACAO LTDA",
+      "categoria": "1.01.90",
+      "valor": 1695
+    },
+    {
+      "nNF": "00007854",
+      "emissao": "11/11/2026",
+      "cancelamento": "12/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "LUIZ THIAGO LIRA DINIZ RANGEL",
+      "categoria": "1.01.90",
+      "valor": 565
+    },
+    {
+      "nNF": "00007871",
+      "emissao": "16/11/2026",
+      "cancelamento": "17/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "ANDRE MOREIRA SILVA",
+      "categoria": "1.01.90",
+      "valor": 753
+    },
+    {
+      "nNF": "00007949",
+      "emissao": "25/11/2026",
+      "cancelamento": "25/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "Marcelo massaroni peçanha",
+      "categoria": "1.01.90",
+      "valor": 4.9
+    },
+    {
+      "nNF": "00007952",
+      "emissao": "25/11/2026",
+      "cancelamento": "26/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "Buchi Brasil Ltda",
+      "categoria": "1.01.90",
+      "valor": 2450
+    },
+    {
+      "nNF": "00007976",
+      "emissao": "27/11/2026",
+      "cancelamento": "27/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "BODEN CLUB LTDA",
+      "categoria": "1.01.98",
+      "valor": 537
+    },
+    {
+      "nNF": "00007981",
+      "emissao": "30/11/2026",
+      "cancelamento": "30/11/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "BRUNA DONAT",
+      "categoria": "1.01.90",
+      "valor": 583
+    }
+  ],
+  "devolucoesOutrosMeses": [
+    {
+      "nNF": "00007842",
+      "data": "06/11/2026",
+      "cliente": "EMPREENDIMENTO SERRA VI LTDA",
+      "valor": -823.5
+    },
+    {
+      "nNF": "00007860",
+      "data": "13/11/2026",
+      "cliente": "IVY GIBIM MARCATO",
+      "valor": -549
+    },
+    {
+      "nNF": "00007886",
+      "data": "17/11/2026",
+      "cliente": "VERTA GESTAO LEGAL LTDA",
+      "valor": -1066.5
+    },
+    {
+      "nNF": "00007887",
+      "data": "17/11/2026",
+      "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
+      "valor": -549
+    },
+    {
+      "nNF": "00007888",
+      "data": "17/11/2026",
+      "cliente": "ESSENZA CONSULTORIA IMOBILIARIA LTDA",
+      "valor": -624
+    },
+    {
+      "nNF": "00007933",
+      "data": "19/11/2026",
+      "cliente": "Gustavo Merçon",
+      "valor": -49.9
+    }
+  ],
+  "totalDevolvidoOutrosMeses": -3661.9
 }
