@@ -72,6 +72,8 @@
   .pace-track{position:relative;height:5vh;background:var(--panel-2);border:1px solid var(--line);border-radius:10px;overflow:visible}
   .pace-fill{z-index:1;position:absolute;top:0;left:0;bottom:0;border-radius:9px 0 0 9px;background:linear-gradient(90deg,rgba(62,207,142,.35),rgba(62,207,142,.75));border-right:2px solid var(--green);transition:width .8s cubic-bezier(.2,.8,.2,1)}
   .pace-should{position:absolute;top:-5px;bottom:-5px;width:3px;background:var(--ink);box-shadow:0 0 0 3px rgba(18,21,26,.6);transition:left .8s}
+  .pace-should.edge-r::after{left:auto;right:-3px;transform:none}
+  .pace-should.edge-l::after{left:-3px;transform:none}
   .pace-should::after{content:attr(data-lbl);position:absolute;top:-4.4vh;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:'Archivo Narrow',sans-serif;font-weight:700;font-size:1.45vw;color:var(--ink);background:var(--bg);padding:1px 6px;border-radius:4px;border:1px solid var(--line)}
   .pace-inside{display:none;position:absolute;top:50%;left:12px;white-space:nowrap;transform:translateY(-50%);font-family:'Archivo Narrow';font-weight:800;font-size:1.1vw;color:#0c130f;z-index:2}
   .pace-labels{position:relative;height:3.6vh;margin-top:.8vh;font-family:'Archivo Narrow',sans-serif;font-weight:700;font-size:1.55vw;color:var(--ink-dim)}
@@ -101,7 +103,15 @@
   .wk-bar{height:10px;background:#0e1218;border-radius:4px;margin-top:.9vh;overflow:hidden}
   .wk-bar span{display:block;height:100%;border-radius:4px;transition:width .8s}
   .comp-card h2::before{background:var(--green)}
-  .comp-list{display:flex;flex-direction:column;flex:1;min-height:0;justify-content:center}
+  .comp-list{display:flex;flex-direction:column;flex:1;min-height:0;justify-content:center;overflow:hidden}
+  .comp-card.fech .comp-row{padding:.15vh 0;gap:.7vw}
+  .comp-card.fech .comp-list{justify-content:space-evenly}
+  .comp-card.fech .comp-meta{display:flex;align-items:baseline;gap:.6vw;min-width:0;flex:1}
+  .comp-card.fech .comp-name .mono{display:none}
+  .comp-card.fech .comp-tag{font-size:.95vw;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .comp-card.fech .comp-icon{width:1.7vw;height:1.7vw;font-size:.85vw;border-radius:6px}
+  .comp-card.fech .comp-name{font-size:1.25vw;line-height:1.1;white-space:nowrap}
+  .comp-card.fech .comp-val{font-size:1.75vw;line-height:1.05}
   .comp-row{display:flex;align-items:center;gap:1vw;padding:.7vh 0;border-bottom:1px solid var(--line)}
   .comp-row:last-child{border-bottom:none}
   .comp-icon{width:2.6vw;height:2.6vw;border-radius:10px;flex:none;display:flex;align-items:center;justify-content:center;font-family:'Archivo Narrow';font-weight:800;font-size:1.4vw}
@@ -237,19 +247,19 @@
         <div class="comp-row" id="rowB2CFixo" style="display:none">
           <div class="comp-icon" style="background:rgba(62,207,142,.14);color:var(--green)">F1</div>
           <div class="comp-meta"><div class="comp-name">B2C Fixo <span class="mono" style="font-size:.7vw;color:var(--ink-faint)">(1.1.63)</span></div>
-          <div class="comp-tag">Assinaturas</div></div>
+          <div class="comp-tag" id="tagB2CFixo">assinaturas</div></div>
           <div class="comp-val" id="compB2CFixo" style="color:var(--green)">—</div>
         </div>
         <div class="comp-row" id="rowB2BFixo" style="display:none">
           <div class="comp-icon" style="background:rgba(91,157,249,.14);color:var(--blue)">F2</div>
           <div class="comp-meta"><div class="comp-name">B2B Fixo <span class="mono" style="font-size:.7vw;color:var(--ink-faint)">(1.1.61)</span></div>
-          <div class="comp-tag">Abastecimentos</div></div>
+          <div class="comp-tag" id="tagB2BFixo">abastecimentos</div></div>
           <div class="comp-val" id="compB2BFixo" style="color:var(--blue)">—</div>
         </div>
         <div class="comp-row" id="rowB2CAvulso" style="display:none">
           <div class="comp-icon" style="background:rgba(139,92,246,.14);color:#8b5cf6">F3</div>
           <div class="comp-meta"><div class="comp-name">B2C Avulso <span class="mono" style="font-size:.7vw;color:var(--ink-faint)">(1.1.64)</span></div>
-          <div class="comp-tag">Sem esforço dedicado</div></div>
+          <div class="comp-tag" id="tagB2CAvulso">e-commerce</div></div>
           <div class="comp-val" id="compB2CAvulso" style="color:#8b5cf6">—</div>
         </div>
         <div class="comp-row">
@@ -446,6 +456,8 @@ function render(d){
   else{pin.style.left='12px';pin.style.color='#0c130f';}
   const ps=document.getElementById('paceShould');
   ps.style.left=shouldL+'%';
+  ps.classList.toggle('edge-r', shouldL>85);
+  ps.classList.toggle('edge-l', shouldL<10);
   ps.setAttribute('data-lbl','Deveria estar · '+fmtK(d.deveriaHoje));
   document.getElementById('paceMax').textContent=fmtK(d.metaAvulso);
   const pr=document.getElementById('paceReal');
@@ -506,7 +518,7 @@ function render(d){
   // composição
   document.getElementById('compAvulso').textContent=fmt(d.totalAvulso);
   document.getElementById('compAvulso').style.color=d.metaMesBatida?'var(--green)':'var(--amber)';
-  document.getElementById('compTag').textContent=d.metaMesBatida?'Sem previsibilidade · meta batida ✓':'Sem previsibilidade · a meta';
+  document.getElementById('compTag').textContent=d.metaMesBatida?'a meta ✓':'a meta';
   document.getElementById('compTag').style.color=d.metaMesBatida?'var(--green)':'var(--amber)';
 
   const fech = d.fechamento || {};
@@ -516,20 +528,23 @@ function render(d){
   const rowB2BFixo  = document.getElementById('rowB2BFixo');
   const rowB2CAvulso= document.getElementById('rowB2CAvulso');
   let total;
-  if(ehFechamento){
-    document.getElementById('compTitulo').textContent='Composição — fechamento real';
+  // 5 linhas sempre: durante o mês as 3 frentes usam a referência travada
+  // (mês anterior); no último dia, o valor real faturado.
+  const ref = d.referencia || { b2cFixo: d.fixoPrevisto || 0, b2bFixo: 0, b2cAvulso: 0 };
+  const fr = ehFechamento ? fech : ref;
+  document.querySelector('.comp-card').classList.add('fech');
+  {
+    document.getElementById('compTitulo').textContent = ehFechamento ? 'Composição — fechamento real' : 'Composição — frente da meta';
     rowFixo.style.display='none';
     rowB2CFixo.style.display=''; rowB2BFixo.style.display=''; rowB2CAvulso.style.display='';
-    document.getElementById('compB2CFixo').textContent=fmt(fech.b2cFixo||0);
-    document.getElementById('compB2BFixo').textContent=fmt(fech.b2bFixo||0);
-    document.getElementById('compB2CAvulso').textContent=fmt(fech.b2cAvulso||0);
-    total = d.totalAvulso + (fech.b2cFixo||0) + (fech.b2bFixo||0) + (fech.b2cAvulso||0);
-  } else {
-    document.getElementById('compTitulo').textContent='Composição — frente da meta';
-    rowFixo.style.display='';
-    rowB2CFixo.style.display='none'; rowB2BFixo.style.display='none'; rowB2CAvulso.style.display='none';
-    document.getElementById('compFixo').textContent=fmt(d.fixoPrevisto);
-    total = d.totalAvulso + d.fixoPrevisto;
+    document.getElementById('compB2CFixo').textContent=fmt(fr.b2cFixo||0);
+    document.getElementById('compB2BFixo').textContent=fmt(fr.b2bFixo||0);
+    document.getElementById('compB2CAvulso').textContent=fmt(fr.b2cAvulso||0);
+    const suf = ehFechamento ? '' : ' · previsto';
+    document.getElementById('tagB2CFixo').textContent='assinaturas'+suf;
+    document.getElementById('tagB2BFixo').textContent='abastecimentos'+suf;
+    document.getElementById('tagB2CAvulso').textContent='e-commerce'+suf;
+    total = d.totalAvulso + (fr.b2cFixo||0) + (fr.b2bFixo||0) + (fr.b2cAvulso||0);
   }
   document.getElementById('compTotal').textContent=fmt(total);
   document.getElementById('compTotal').style.color = total>=d.metaMes ? 'var(--green)' : (temPiso && total>=d.pisoMes ? 'var(--amber)' : 'var(--ink)');
