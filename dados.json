@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-11-30T14:06:37.239Z",
+  "atualizadoEm": "2026-11-30T14:09:22.184Z",
   "data": "2026-11-30",
   "mesDaMeta": "2026-11",
   "metaCadastrada": true,
@@ -8,16 +8,16 @@
   "pisoMes": null,
   "metaAvulso": 122000,
   "pisoAvulso": null,
-  "fixoPrevisto": 6337.750000000002,
+  "fixoPrevisto": 6491.710000000002,
   "fechamento": {
     "ehUltimoDia": true,
-    "b2cFixo": 6337.75,
+    "b2cFixo": 6491.71,
     "b2bFixo": 0,
     "b2cAvulso": 146.3,
-    "fixoReal": 6337.75
+    "fixoReal": 6491.71
   },
   "totalAvulso": 77019.12,
-  "totalComFixo": 83356.87,
+  "totalComFixo": 83510.83,
   "falta": 44980.88,
   "faltaPiso": 44980.88,
   "pctAvulso": 63.130426229508195,
