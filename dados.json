@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-04T03:01:02.322Z",
+  "atualizadoEm": "2026-12-04T13:45:45.063Z",
   "data": "2026-12-04",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
@@ -21,11 +21,11 @@
     "b2cAvulso": 0,
     "fixoReal": 49.9
   },
-  "totalAvulso": 4507,
-  "totalComFixo": 11931,
-  "falta": 110069,
-  "faltaPiso": 110069,
-  "pctAvulso": 3.933633570730345,
+  "totalAvulso": 4956.5,
+  "totalComFixo": 12380.5,
+  "falta": 109619.5,
+  "faltaPiso": 109619.5,
+  "pctAvulso": 4.325949588046362,
   "pctPiso": 100,
   "metaMesBatida": false,
   "pisoMesBatido": false,
@@ -33,11 +33,11 @@
   "deveriaHoje": 20832,
   "deveriaHojePiso": 20832,
   "hojeEhUtil": true,
-  "feitoHoje": 0,
+  "feitoHoje": 449.5,
   "metaDia": 5793.11,
   "metaDiaPiso": 5793.11,
-  "faltaHoje": 5793.11,
-  "faltaHojePiso": 5793.11,
+  "faltaHoje": 5343.61,
+  "faltaHojePiso": 5343.61,
   "metaDiaBatida": false,
   "pisoDiaBatido": false,
   "statusDia": "vermelho",
@@ -55,10 +55,10 @@
       "diasUteis": 4,
       "situacao": "atual",
       "status": "atual",
-      "real": 4507,
+      "real": 4956.5,
       "meta": 20832,
       "piso": null,
-      "pct": 21.634984639016896
+      "pct": 23.792722734254994
     },
     {
       "semana": 2,
@@ -107,7 +107,8 @@
   ],
   "porDia": {
     "2026-12-01": 1092,
-    "2026-12-02": 3415
+    "2026-12-02": 3415,
+    "2026-12-04": 449.5
   },
   "devolucoes": [],
   "totalDevolvido": 0,
