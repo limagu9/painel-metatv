@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-10T16:05:54.396Z",
+  "atualizadoEm": "2026-12-10T17:01:16.947Z",
   "data": "2026-12-10",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
@@ -114,8 +114,21 @@
   "devolucoes": [],
   "totalDevolvido": 0,
   "devolvidoAvulso": 0,
-  "canceladasIgnoradas": 0,
-  "canceladas": [],
+  "canceladasIgnoradas": 1,
+  "canceladas": [
+    {
+      "nNF": "00008035",
+      "emissao": "10/12/2026",
+      "cancelamento": "10/12/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "MARIAH SILVA LEANDRO CAMPOS",
+      "categoria": "1.01.98",
+      "valor": 565
+    }
+  ],
   "devolucoesOutrosMeses": [],
   "totalDevolvidoOutrosMeses": 0
 }
