@@ -1,7 +1,7 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-09T22:51:17.861Z",
-  "data": "2026-12-09",
+  "atualizadoEm": "2026-12-10T03:01:03.617Z",
+  "data": "2026-12-10",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
   "metaMes": 122000,
@@ -16,33 +16,33 @@
   },
   "fechamento": {
     "ehUltimoDia": false,
-    "b2cFixo": 1191.9,
+    "b2cFixo": 49.9,
     "b2bFixo": 0,
     "b2cAvulso": 0,
-    "fixoReal": 1191.9
+    "fixoReal": 49.9
   },
-  "totalAvulso": 11581.5,
-  "totalComFixo": 19005.5,
-  "falta": 102994.5,
-  "faltaPiso": 102994.5,
-  "pctAvulso": 10.108137829912023,
+  "totalAvulso": 12723.5,
+  "totalComFixo": 20147.5,
+  "falta": 101852.5,
+  "faltaPiso": 101852.5,
+  "pctAvulso": 11.104856165340037,
   "pctPiso": 100,
   "metaMesBatida": false,
   "pisoMesBatido": false,
   "statusMes": "vermelho",
-  "deveriaHoje": 36456,
-  "deveriaHojePiso": 36456,
+  "deveriaHoje": 41664,
+  "deveriaHojePiso": 41664,
   "hojeEhUtil": true,
   "feitoHoje": 0,
-  "metaDia": 6437.16,
-  "metaDiaPiso": 6437.16,
-  "faltaHoje": 6437.16,
-  "faltaHojePiso": 6437.16,
+  "metaDia": 6790.17,
+  "metaDiaPiso": 6790.17,
+  "faltaHoje": 6790.17,
+  "faltaHojePiso": 6790.17,
   "metaDiaBatida": false,
   "pisoDiaBatido": false,
   "statusDia": "vermelho",
-  "nFechados": 6,
-  "nRestantes": 16,
+  "nFechados": 7,
+  "nRestantes": 15,
   "totalUteis": 22,
   "feriadosNoMes": [
     "2026-12-25"
@@ -66,10 +66,10 @@
       "diasUteis": 5,
       "situacao": "atual",
       "status": "atual",
-      "real": 0,
+      "real": 1142,
       "meta": 28609.58,
       "piso": null,
-      "pct": 0
+      "pct": 3.9916694580778582
     },
     {
       "semana": 3,
@@ -78,7 +78,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 32185.78,
+      "meta": 33950.83,
       "piso": null,
       "pct": 0
     },
@@ -89,7 +89,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 25748.63,
+      "meta": 27160.67,
       "piso": null,
       "pct": 0
     },
@@ -100,7 +100,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 25748.63,
+      "meta": 27160.67,
       "piso": null,
       "pct": 0
     }
@@ -108,7 +108,8 @@
   "porDia": {
     "2026-12-01": 1092,
     "2026-12-02": 3415,
-    "2026-12-04": 7074.5
+    "2026-12-04": 7074.5,
+    "2026-12-09": 1142
   },
   "devolucoes": [],
   "totalDevolvido": 0,
