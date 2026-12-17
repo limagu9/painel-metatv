@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-17T20:20:33.169Z",
+  "atualizadoEm": "2026-12-17T20:30:34.624Z",
   "data": "2026-12-17",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
@@ -119,7 +119,7 @@
   "devolucoes": [],
   "totalDevolvido": 0,
   "devolvidoAvulso": 0,
-  "canceladasIgnoradas": 1,
+  "canceladasIgnoradas": 2,
   "canceladas": [
     {
       "nNF": "00008035",
@@ -132,6 +132,18 @@
       "cliente": "MARIAH SILVA LEANDRO CAMPOS",
       "categoria": "1.01.98",
       "valor": 565
+    },
+    {
+      "nNF": "00008076",
+      "emissao": "17/12/2026",
+      "cancelamento": "17/12/2026",
+      "denegada": "N",
+      "inutilizada": "",
+      "tipo": "saída",
+      "finalidade": "1",
+      "cliente": "COMERCIAL CT DISTRIBUIDORA LTDA",
+      "categoria": "1.01.90",
+      "valor": 1012
     }
   ],
   "devolucoesOutrosMeses": [],
