@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-18T03:01:06.067Z",
+  "atualizadoEm": "2026-12-18T14:54:39.512Z",
   "data": "2026-12-18",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
@@ -16,16 +16,16 @@
   },
   "fechamento": {
     "ehUltimoDia": false,
-    "b2cFixo": 1720.28,
+    "b2cFixo": 1980.92,
     "b2bFixo": 299.7,
     "b2cAvulso": 0,
-    "fixoReal": 2019.98
+    "fixoReal": 2280.62
   },
-  "totalAvulso": 34631.57,
-  "totalComFixo": 42055.57,
-  "falta": 79944.43,
-  "faltaPiso": 79944.43,
-  "pctAvulso": 30.225850090769445,
+  "totalAvulso": 36157.57,
+  "totalComFixo": 43581.57,
+  "falta": 78418.43,
+  "faltaPiso": 78418.43,
+  "pctAvulso": 31.557717148442954,
   "pctPiso": 100,
   "metaMesBatida": false,
   "pisoMesBatido": false,
@@ -34,10 +34,10 @@
   "deveriaHojePiso": 72912,
   "hojeEhUtil": true,
   "feitoHoje": 0,
-  "metaDia": 8882.71,
-  "metaDiaPiso": 8882.71,
-  "faltaHoje": 8882.71,
-  "faltaHojePiso": 8882.71,
+  "metaDia": 8713.16,
+  "metaDiaPiso": 8713.16,
+  "faltaHoje": 8713.16,
+  "faltaHojePiso": 8713.16,
   "metaDiaBatida": false,
   "pisoDiaBatido": false,
   "statusDia": "vermelho",
@@ -55,10 +55,10 @@
       "diasUteis": 4,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 11581.5,
+      "real": 12231.5,
       "meta": 20832,
       "piso": null,
-      "pct": 55.59475806451613
+      "pct": 58.714957757296474
     },
     {
       "semana": 2,
@@ -66,10 +66,10 @@
       "diasUteis": 5,
       "situacao": "fechada",
       "status": "vermelho",
-      "real": 10887.67,
-      "meta": 28609.58,
+      "real": 11103.67,
+      "meta": 28429.03,
       "piso": null,
-      "pct": 38.05602435081485
+      "pct": 39.05750870833313
     },
     {
       "semana": 3,
@@ -77,10 +77,10 @@
       "diasUteis": 5,
       "situacao": "atual",
       "status": "atual",
-      "real": 12162.4,
-      "meta": 35425.7,
+      "real": 12822.4,
+      "meta": 35092.63,
       "piso": null,
-      "pct": 34.332133675645984
+      "pct": 36.53872942628865
     },
     {
       "semana": 4,
@@ -89,7 +89,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 35530.86,
+      "meta": 34852.64,
       "piso": null,
       "pct": 0
     },
@@ -100,25 +100,26 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 35530.86,
+      "meta": 34852.64,
       "piso": null,
       "pct": 0
     }
   ],
   "porDia": {
-    "2026-12-01": 1092,
-    "2026-12-02": 3415,
-    "2026-12-04": 7074.5,
+    "2026-12-01": 1177,
+    "2026-12-02": 3695,
+    "2026-12-04": 7359.5,
     "2026-12-09": 1142,
-    "2026-12-10": 2466.7,
-    "2026-12-11": 7278.97,
-    "2026-12-15": 5628,
-    "2026-12-16": 4485,
-    "2026-12-17": 2049.4
+    "2026-12-10": 2528.7,
+    "2026-12-11": 7432.97,
+    "2026-12-15": 5893,
+    "2026-12-16": 4800,
+    "2026-12-17": 2129.4
   },
   "devolucoes": [],
   "totalDevolvido": 0,
   "devolvidoAvulso": 0,
+  "freteAvulso": 1526,
   "canceladasIgnoradas": 2,
   "canceladas": [
     {
@@ -143,7 +144,7 @@
       "finalidade": "1",
       "cliente": "COMERCIAL CT DISTRIBUIDORA LTDA",
       "categoria": "1.01.90",
-      "valor": 1012
+      "valor": 1092
     }
   ],
   "devolucoesOutrosMeses": [],
