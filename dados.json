@@ -1,7 +1,7 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-19T00:10:29.247Z",
-  "data": "2026-12-18",
+  "atualizadoEm": "2026-12-19T03:01:06.381Z",
+  "data": "2026-12-19",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
   "metaMes": 122000,
@@ -32,17 +32,17 @@
   "statusMes": "vermelho",
   "deveriaHoje": 72912,
   "deveriaHojePiso": 72912,
-  "hojeEhUtil": true,
-  "feitoHoje": 740,
-  "metaDia": 8713.16,
-  "metaDiaPiso": 8713.16,
-  "faltaHoje": 7973.16,
-  "faltaHojePiso": 7973.16,
+  "hojeEhUtil": false,
+  "feitoHoje": 0,
+  "metaDia": 9709.8,
+  "metaDiaPiso": 9709.8,
+  "faltaHoje": 9709.8,
+  "faltaHojePiso": 9709.8,
   "metaDiaBatida": false,
   "pisoDiaBatido": false,
   "statusDia": "vermelho",
-  "nFechados": 13,
-  "nRestantes": 9,
+  "nFechados": 14,
+  "nRestantes": 8,
   "totalUteis": 22,
   "feriadosNoMes": [
     "2026-12-25"
@@ -89,7 +89,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 34852.64,
+      "meta": 38839.21,
       "piso": null,
       "pct": 0
     },
@@ -100,7 +100,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 34852.64,
+      "meta": 38839.21,
       "piso": null,
       "pct": 0
     }
