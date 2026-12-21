@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-21T20:03:42.970Z",
+  "atualizadoEm": "2026-12-21T20:04:55.009Z",
   "data": "2026-12-21",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
@@ -16,10 +16,10 @@
   },
   "fechamento": {
     "ehUltimoDia": false,
-    "b2cFixo": 5234.3,
+    "b2cFixo": 5416.27,
     "b2bFixo": 1498.2,
     "b2cAvulso": 0,
-    "fixoReal": 6732.5
+    "fixoReal": 6914.47
   },
   "totalAvulso": 37403.92,
   "totalComFixo": 44827.92,
