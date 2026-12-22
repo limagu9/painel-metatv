@@ -1,16 +1,16 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-22T20:47:24.712Z",
+  "atualizadoEm": "2026-12-22T21:15:50.391Z",
   "data": "2026-12-22",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
   "metaMes": 122000,
   "pisoMes": null,
-  "metaAvulso": 114576,
+  "metaAvulso": 113488.8,
   "pisoAvulso": null,
-  "fixoPrevisto": 7424,
+  "fixoPrevisto": 8511.199999999999,
   "referencia": {
-    "b2cFixo": 7277.7,
+    "b2cFixo": 8364.9,
     "b2bFixo": 0,
     "b2cAvulso": 146.3
   },
@@ -22,22 +22,22 @@
     "fixoReal": 6954.14
   },
   "totalAvulso": 37725.92,
-  "totalComFixo": 45149.92,
-  "falta": 76850.08,
-  "faltaPiso": 76850.08,
-  "pctAvulso": 32.92654657170786,
+  "totalComFixo": 46237.12,
+  "falta": 75762.88,
+  "faltaPiso": 75762.88,
+  "pctAvulso": 33.241976300745094,
   "pctPiso": 100,
   "metaMesBatida": false,
   "pisoMesBatido": false,
   "statusMes": "vermelho",
-  "deveriaHoje": 83328,
-  "deveriaHojePiso": 83328,
+  "deveriaHoje": 82537.31,
+  "deveriaHojePiso": 82537.31,
   "hojeEhUtil": true,
   "feitoHoje": 0,
-  "metaDia": 10978.58,
-  "metaDiaPiso": 10978.58,
-  "faltaHoje": 10978.58,
-  "faltaHojePiso": 10978.58,
+  "metaDia": 10823.27,
+  "metaDiaPiso": 10823.27,
+  "faltaHoje": 10823.27,
+  "faltaHojePiso": 10823.27,
   "metaDiaBatida": false,
   "pisoDiaBatido": false,
   "statusDia": "vermelho",
@@ -56,9 +56,9 @@
       "situacao": "fechada",
       "status": "vermelho",
       "real": 12231.5,
-      "meta": 20832,
+      "meta": 20634.33,
       "piso": null,
-      "pct": 58.714957757296474
+      "pct": 59.27743530639147
     },
     {
       "semana": 2,
@@ -67,9 +67,9 @@
       "situacao": "fechada",
       "status": "vermelho",
       "real": 11103.67,
-      "meta": 28429.03,
+      "meta": 28127.03,
       "piso": null,
-      "pct": 39.05750870833313
+      "pct": 39.47686932201431
     },
     {
       "semana": 3,
@@ -78,9 +78,9 @@
       "situacao": "fechada",
       "status": "vermelho",
       "real": 14068.75,
-      "meta": 35092.63,
+      "meta": 34674.47,
       "piso": null,
-      "pct": 40.09033017345414
+      "pct": 40.57379608563737
     },
     {
       "semana": 4,
@@ -89,9 +89,9 @@
       "situacao": "atual",
       "status": "atual",
       "real": 322,
-      "meta": 38586.04,
+      "meta": 38042.44,
       "piso": null,
-      "pct": 0.8344986943464527
+      "pct": 0.8464231000955774
     },
     {
       "semana": 5,
@@ -100,7 +100,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 43914.33,
+      "meta": 43293.07,
       "piso": null,
       "pct": 0
     }
