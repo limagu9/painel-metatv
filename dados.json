@@ -1,7 +1,7 @@
 {
   "versao": 2,
-  "atualizadoEm": "2026-12-21T22:00:20.190Z",
-  "data": "2026-12-21",
+  "atualizadoEm": "2026-12-22T03:01:07.097Z",
+  "data": "2026-12-22",
   "mesDaMeta": "2026-12",
   "metaCadastrada": true,
   "metaMes": 122000,
@@ -16,33 +16,33 @@
   },
   "fechamento": {
     "ehUltimoDia": false,
-    "b2cFixo": 5777.94,
+    "b2cFixo": 5455.94,
     "b2bFixo": 1498.2,
     "b2cAvulso": 0,
-    "fixoReal": 7276.14
+    "fixoReal": 6954.14
   },
-  "totalAvulso": 37403.92,
-  "totalComFixo": 44827.92,
-  "falta": 77172.08,
-  "faltaPiso": 77172.08,
-  "pctAvulso": 32.64551040357492,
+  "totalAvulso": 37725.92,
+  "totalComFixo": 45149.92,
+  "falta": 76850.08,
+  "faltaPiso": 76850.08,
+  "pctAvulso": 32.92654657170786,
   "pctPiso": 100,
   "metaMesBatida": false,
   "pisoMesBatido": false,
   "statusMes": "vermelho",
-  "deveriaHoje": 78120,
-  "deveriaHojePiso": 78120,
+  "deveriaHoje": 83328,
+  "deveriaHojePiso": 83328,
   "hojeEhUtil": true,
   "feitoHoje": 0,
-  "metaDia": 9646.51,
-  "metaDiaPiso": 9646.51,
-  "faltaHoje": 9646.51,
-  "faltaHojePiso": 9646.51,
+  "metaDia": 10978.58,
+  "metaDiaPiso": 10978.58,
+  "faltaHoje": 10978.58,
+  "faltaHojePiso": 10978.58,
   "metaDiaBatida": false,
   "pisoDiaBatido": false,
   "statusDia": "vermelho",
-  "nFechados": 14,
-  "nRestantes": 8,
+  "nFechados": 15,
+  "nRestantes": 7,
   "totalUteis": 22,
   "feriadosNoMes": [
     "2026-12-25"
@@ -88,10 +88,10 @@
       "diasUteis": 4,
       "situacao": "atual",
       "status": "atual",
-      "real": 0,
+      "real": 322,
       "meta": 38586.04,
       "piso": null,
-      "pct": 0
+      "pct": 0.8344986943464527
     },
     {
       "semana": 5,
@@ -100,7 +100,7 @@
       "situacao": "aberta",
       "status": "aberta",
       "real": 0,
-      "meta": 38586.04,
+      "meta": 43914.33,
       "piso": null,
       "pct": 0
     }
@@ -116,7 +116,8 @@
     "2026-12-16": 4800,
     "2026-12-17": 2129.4,
     "2026-12-18": 740,
-    "2026-12-19": 506.35
+    "2026-12-19": 506.35,
+    "2026-12-21": 322
   },
   "devolucoes": [],
   "totalDevolvido": 0,
